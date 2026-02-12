@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Acceloka.Api/Acceloka.Api.csproj" />
+  <Project Path="Acceloka.domain/Acceloka.domain.csproj" />
+  <Project Path="Acceloka.Features/Acceloka.Features.csproj" />
+  <Project Path="Acceloka.Infrastructure/Acceloka.Infrastructure.csproj" />
+</Solution>
