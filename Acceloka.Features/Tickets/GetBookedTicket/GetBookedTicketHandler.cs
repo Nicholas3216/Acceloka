@@ -38,7 +38,8 @@ public class GetBookedTicketHandler : IRequestHandler<GetBookedTicketQuery, GetB
                 {
                     TicketCode = x.Detail.TicketCode,
                     TicketName = x.Meta.Name,
-                    EventDate = x.Meta.EventDate.ToString("dd-MM-yyyy HH:mm") 
+                    EventDate = x.Meta.EventDate.ToString("dd-MM-yyyy HH:mm"), 
+                    Quantity = x.Detail.Quantity
                 }).ToList()
             }).ToList();
 

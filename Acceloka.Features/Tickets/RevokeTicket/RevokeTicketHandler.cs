@@ -26,8 +26,11 @@ public class RevokeTicketHandler : IRequestHandler<RevokeTicketCommand, List<Rev
 
         var ticketMaster = await _context.Tickets.FirstAsync(t => t.Code == request.TicketCode, cancellationToken);
 
+        var pricePerUnit = booking.TotalPrice / detailToRevoke.Quantity;
         detailToRevoke.Quantity -= request.Qty;
         ticketMaster.Quota += request.Qty;
+
+        booking.TotalPrice -= request.Qty * pricePerUnit;
 
         if (detailToRevoke.Quantity == 0)
         {

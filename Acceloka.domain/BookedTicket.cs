@@ -8,5 +8,6 @@ public class BookedTicket
 
     public decimal TotalPrice { get; set; }
 
+
     public List<BookedTicketDetail> Details { get; set; } = new();
 }

@@ -60,7 +60,7 @@ public class AppDbContext : DbContext
                 Code = "H001",
                 Name = "Ibis Hotel Jakarta 21-23",
                 CategoryName = "Hotel",
-                Price = 50000000,
+                Price = 500000,
                 Quota = 76,
                 EventDate = new DateTime(2026, 03, 10, 14, 0, 0) 
             }

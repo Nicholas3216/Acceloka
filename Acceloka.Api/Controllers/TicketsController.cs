@@ -41,6 +41,14 @@ public class TicketsController : ControllerBase
         return Ok(result);
     }
 
+    [HttpGet("get-all-bookings")]
+    public async Task<IActionResult> GetAllBookings()
+    {
+        var result = await _mediator.Send(new GetAllBookingsQuery());
+
+        return Ok(result);  
+    }
+
     [HttpPut("edit-booked-ticket/{bookedTicketId}")]
     public async Task<IActionResult> EditBookedTicket(int bookedTicketId, [FromBody] UpdateBookingCommand command)
     {
