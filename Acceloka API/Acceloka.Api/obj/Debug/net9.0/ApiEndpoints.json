@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Acceloka.Api.Controllers.TestDbController",
+    "Method": "Get",
+    "RelativePath": "api/TestDb",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
