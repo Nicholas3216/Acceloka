@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+:root {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Mendaftarkan font Poppins agar bisa digunakan sebagai class 'font-poppins' */
+  --font-poppins: var(--font-poppins), ui-sans-serif, system-ui;
+  
+  /* Opsional: Jika kamu ingin Poppins menjadi font default 'sans' */
+  --font-sans: var(--font-poppins), var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* Mengganti Arial dengan Poppins sebagai font utama */
+  font-family: var(--font-poppins), sans-serif;
+  /* Membuat rendering font lebih halus */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
